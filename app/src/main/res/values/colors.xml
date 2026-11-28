@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Nothing OS Widget Signature Palette -->
+    <color name="nothing_widget_bg">#0D0D0D</color>
+    <color name="nothing_widget_bg_border">#262626</color>
+    <color name="nothing_widget_card_bg">#161616</color>
+    <color name="nothing_widget_card_selected_bg">#202020</color>
+    <color name="nothing_widget_card_border">#282828</color>
+    <color name="nothing_widget_badge_border">#333333</color>
+
+    <!-- Nothing Red & Accents -->
+    <color name="nothing_widget_red">#D71921</color>
+    <color name="nothing_widget_red_glow">#FF2A32</color>
+    <color name="nothing_widget_red_container">#281012</color>
+    <color name="nothing_widget_matrix_green">#00E575</color>
+
+    <!-- Monochrome Values -->
+    <color name="nothing_widget_white">#FFFFFF</color>
+    <color name="nothing_widget_glyph_white">#F5F5F5</color>
+    <color name="nothing_widget_black">#000000</color>
+    <color name="nothing_widget_text_primary">#FFFFFF</color>
+    <color name="nothing_widget_text_secondary">#8E8E8E</color>
+    <color name="nothing_widget_text_tertiary">#5E5E5E</color>
+
+    <!-- Legacy / Compatibility Mappings with Nothing OS Styling -->
+    <color name="m3_widget_bg">#0D0D0D</color>
+    <color name="m3_widget_bg_border">#262626</color>
+    <color name="m3_widget_header_bg">#0D0D0D</color>
+    <color name="m3_widget_card_bg">#161616</color>
+    <color name="m3_widget_card_selected_bg">#202020</color>
+    <color name="m3_widget_card_border">#282828</color>
+    
+    <color name="m3_widget_primary">#FFFFFF</color>
+    <color name="m3_widget_primary_variant">#E5E5E5</color>
+    <color name="m3_widget_primary_container">#1F1F1F</color>
+    <color name="m3_widget_on_primary">#000000</color>
+    <color name="m3_widget_on_primary_container">#FFFFFF</color>
+    
+    <color name="m3_widget_text_primary">#FFFFFF</color>
+    <color name="m3_widget_text_secondary">#8E8E8E</color>
+    <color name="m3_widget_text_tertiary">#5E5E5E</color>
+    
+    <color name="m3_widget_accent_mint">#00E575</color>
+    <color name="m3_widget_accent_mint_container">#122416</color>
+    <color name="m3_widget_accent_amber">#D71921</color>
+    <color name="m3_widget_accent_amber_container">#281012</color>
+    <color name="m3_widget_accent_sky">#D71921</color>
+    
+    <color name="m3_widget_tab_active">#FFFFFF</color>
+    <color name="m3_widget_tab_inactive">#161616</color>
+    <color name="m3_widget_tab_text_active">#000000</color>
+    <color name="m3_widget_tab_text_inactive">#8E8E8E</color>
+    
+    <color name="m3_widget_day_today_stroke">#D71921</color>
+    <color name="m3_widget_day_selected">#FFFFFF</color>
+    
+    <color name="m3_widget_btn_done_bg">#1A1A1A</color>
+    <color name="m3_widget_btn_done_stroke">#2E2E2E</color>
+    <color name="m3_widget_btn_done_text">#00E575</color>
+    
+    <color name="ic_launcher_background">#0D0D0D</color>
+</resources>

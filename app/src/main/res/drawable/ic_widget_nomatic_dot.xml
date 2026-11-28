@@ -1,0 +1,20 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="22dp"
+    android:height="22dp"
+    android:viewportWidth="22"
+    android:viewportHeight="22">
+    <!-- Outer subtle dark ring -->
+    <path
+        android:fillColor="#222A1214"
+        android:strokeColor="#55D71921"
+        android:strokeWidth="1"
+        android:pathData="M11,11m-9,0a9,9 0 1,0 18,0a9,9 0 1,0 -18,0" />
+    <!-- Iconic Nothing Red center dot -->
+    <path
+        android:fillColor="#FFD71921"
+        android:pathData="M11,11m-5,0a5,5 0 1,0 10,0a5,5 0 1,0 -10,0" />
+    <!-- High-tech inner core point -->
+    <path
+        android:fillColor="#FFFF3B44"
+        android:pathData="M11,11m-2,0a2,2 0 1,0 4,0a2,2 0 1,0 -4,0" />
+</vector>

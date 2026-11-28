@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Nomatic Remind</string>
+    <string name="channel_reminder_calls_name">Reminder Calls</string>
+    <string name="channel_reminder_calls_description">Simulated incoming call reminders with voice announcements</string>
+    <string name="channel_reminder_notifications_name">Standard Notifications</string>
+    <string name="channel_reminder_notifications_description">General reminder alerts and missed call notifications</string>
+
+    <string name="widget_name">Nomatic Remind &amp; Calendar</string>
+    <string name="widget_description">Material 3 interactive widget with quick scheduling and calendar view</string>
+    <string name="widget_quick_add">+ Add</string>
+    <string name="widget_tab_upcoming">Upcoming</string>
+    <string name="widget_tab_calendar">Calendar</string>
+    <string name="widget_no_upcoming">No upcoming reminders</string>
+    <string name="widget_tap_to_add">Tap + to add a reminder</string>
+    <string name="widget_mark_done">Done</string>
+</resources>

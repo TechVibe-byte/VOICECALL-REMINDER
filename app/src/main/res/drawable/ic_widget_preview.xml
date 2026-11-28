@@ -1,0 +1,60 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="150dp"
+    android:viewportWidth="200"
+    android:viewportHeight="150">
+    <!-- Nothing OS Outer squircle container -->
+    <path
+        android:fillColor="#FF0D0D0D"
+        android:strokeColor="#FF262626"
+        android:strokeWidth="2"
+        android:pathData="M 16 4 L 184 4 A 14 14 0 0 1 198 18 L 198 132 A 14 14 0 0 1 184 146 L 16 146 A 14 14 0 0 1 2 132 L 2 18 A 14 14 0 0 1 16 4 Z" />
+    
+    <!-- Red Status Dot -->
+    <path
+        android:fillColor="#FFD71921"
+        android:pathData="M 16 18 A 4 4 0 1 1 16 26 A 4 4 0 1 1 16 18 Z" />
+        
+    <!-- Brand Title Bar -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M 26 20 L 70 20 A 2 2 0 0 1 72 22 L 72 23 A 2 2 0 0 1 70 25 L 26 25 A 2 2 0 0 1 24 23 L 24 22 A 2 2 0 0 1 26 20 Z" />
+
+    <!-- Stark White Active Tab Pill -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M 100 16 L 140 16 A 5 5 0 0 1 145 21 L 145 23 A 5 5 0 0 1 140 28 L 100 28 A 5 5 0 0 1 95 23 L 95 21 A 5 5 0 0 1 100 16 Z" />
+
+    <!-- Stark White Quick Add Pill -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M 155 16 L 182 16 A 5 5 0 0 1 187 21 L 187 23 A 5 5 0 0 1 182 28 L 155 28 A 5 5 0 0 1 150 23 L 150 21 A 5 5 0 0 1 155 16 Z" />
+
+    <!-- Divider -->
+    <path
+        android:strokeColor="#FF262626"
+        android:strokeWidth="1"
+        android:pathData="M 12 36 L 188 36" />
+
+    <!-- Card 1 (Nothing Squircle Obsidian Card) -->
+    <path
+        android:fillColor="#FF161616"
+        android:strokeColor="#FF282828"
+        android:strokeWidth="1"
+        android:pathData="M 24 44 L 176 44 A 8 8 0 0 1 184 52 L 184 76 A 8 8 0 0 1 176 84 L 24 84 A 8 8 0 0 1 16 76 L 16 52 A 8 8 0 0 1 24 44 Z" />
+    <!-- Time badge on card 1 -->
+    <path
+        android:fillColor="#FF202020"
+        android:pathData="M 26 50 L 58 50 A 3 3 0 0 1 61 53 L 61 59 A 3 3 0 0 1 58 62 L 26 62 A 3 3 0 0 1 23 59 L 23 53 A 3 3 0 0 1 26 50 Z" />
+
+    <!-- Card 2 (Nothing Squircle Obsidian Card) -->
+    <path
+        android:fillColor="#FF161616"
+        android:strokeColor="#FF282828"
+        android:strokeWidth="1"
+        android:pathData="M 24 94 L 176 94 A 8 8 0 0 1 184 102 L 184 126 A 8 8 0 0 1 176 134 L 24 134 A 8 8 0 0 1 16 126 L 16 102 A 8 8 0 0 1 24 94 Z" />
+    <!-- Time badge on card 2 -->
+    <path
+        android:fillColor="#FF202020"
+        android:pathData="M 26 100 L 58 100 A 3 3 0 0 1 61 103 L 61 109 A 3 3 0 0 1 58 112 L 26 112 A 3 3 0 0 1 23 109 L 23 103 A 3 3 0 0 1 26 100 Z" />
+</vector>
