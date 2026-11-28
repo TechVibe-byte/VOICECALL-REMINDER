@@ -4,6 +4,8 @@
 [![Language](https://img.shields.io/badge/Kotlin-2.0%2B-purple.svg?style=flat-square&logo=kotlin)](https://kotlinlang.org/)
 [![UI](https://img.shields.io/badge/UI-Jetpack%20Compose%20%2B%20Material%203-blue.svg?style=flat-square&logo=jetpackcompose)](https://developer.android.com/jetpack/compose)
 [![Style](https://img.shields.io/badge/Design-Nothing%20OS%20%2F%20Ndot%20Aesthetic-black.svg?style=flat-square)](https://nothing.tech)
+[![Download APK](https://img.shields.io/badge/Download-APK%20(Direct)-success.svg?style=flat-square&logo=android)](../../releases/latest)
+[![CI Build](https://img.shields.io/badge/Build-GitHub%20Actions-blue.svg?style=flat-square&logo=githubactions)](../../actions/workflows/build-apk.yml)
 [![License](https://img.shields.io/badge/License-MIT-lightgrey.svg?style=flat-square)](LICENSE)
 [![Privacy](https://img.shields.io/badge/Privacy-100%25%20On--Device%20%7C%20No%20Cloud-success.svg?style=flat-square)](https://developer.android.com/reference/android/speech/tts/TextToSpeech)
 
@@ -12,8 +14,36 @@
 
 ---
 
+## 📥 How to Download & Install the APK
+
+You can easily download and install the app directly on your Android phone using GitHub Actions:
+
+### Option 1: Direct Download via GitHub Releases (Recommended) 🌟
+1. Go to the **[Releases](../../releases/latest)** section of this GitHub repository.
+2. Under **Assets**, click on `VoiceCall-Reminder-debug.apk` to download the APK.
+3. Open the downloaded file on your Android device to install!
+
+### Option 2: Download the Latest Build Artifact from GitHub Actions 🚀
+Every push and update automatically builds a fresh APK:
+1. Go to the **[Actions](../../actions/workflows/build-apk.yml)** tab at the top of this repository.
+2. Click on the latest workflow run (e.g. *"Build & Release Android APK"*).
+3. Scroll down to the bottom of the page to find the **Artifacts** section.
+4. Click **`VoiceCall-Reminder-debug-apk`** to download the zip containing the ready-to-install APK!
+
+### Option 3: Trigger a Manual Build with One Click ⚡
+1. Go to **Actions ➔ Build & Release Android APK**.
+2. Click the **"Run workflow"** button on the right.
+3. (Optional) Check *"Publish as a public GitHub Release?"* if you want it published under Releases.
+4. Click **Run workflow**. In ~2 minutes, your fresh APK is ready for download!
+
+> [!TIP]
+> **Android Installation Note**: If your Android device shows *"Install unknown apps"*, tap **Settings** and allow your browser or file manager to install applications. This is standard for apps downloaded directly outside the Google Play Store.
+
+---
+
 ## 📖 Table of Contents
 
+- [📥 How to Download & Install the APK](#-how-to-download--install-the-apk)
 - [🌟 Why VoiceCall Reminder?](#-why-voicecall-reminder)
 - [✨ Key Features at a Glance](#-key-features-at-a-glance)
 - [🔍 In-Depth Feature Tour](#-in-depth-feature-tour)
@@ -432,7 +462,12 @@ Some device manufacturers (e.g., Xiaomi, Samsung, OnePlus, Huawei) enforce non-s
 
 ## 💻 Build & Installation Guide
 
-### Prerequisites
+You can either build the application locally or let **GitHub Actions** build it automatically in the cloud.
+
+### ☁️ Automated Cloud Build (GitHub Actions)
+Every commit to `main` and every version tag automatically compiles the APK using GitHub's cloud runners. See [📥 How to Download & Install the APK](#-how-to-download--install-the-apk) for instructions on downloading pre-compiled APKs.
+
+### 🛠️ Local Build Instructions
 - **JDK**: Version 17
 - **Android SDK**: Build-Tools `35.0.0`
 - **Gradle**: 8.14.3+
