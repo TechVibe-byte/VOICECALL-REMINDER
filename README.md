@@ -41,9 +41,23 @@ Every push and update automatically builds a fresh APK:
 
 ---
 
+## 📸 Screenshots & Visual Tour
+
+<div align="center">
+
+| 🏠 Smart Dashboard & AI Bot | 📋 Categorized Reminders List | 📅 Interactive Home Screen Widget |
+| :---: | :---: | :---: |
+| <img src="screenshots/dashboard.jpg" width="260" alt="Nomatic Remind Dashboard Screen" /> | <img src="screenshots/reminders_list.jpg" width="260" alt="Filtered Reminders List Screen" /> | <img src="screenshots/home_widget.jpg" width="260" alt="Interactive Android Home Screen Widget" /> |
+| *Hero next call, metrics & AI Bot* | *Completed tasks, categories & actions* | *Live 7-day calendar & 1-tap Done* |
+
+</div>
+
+---
+
 ## 📖 Table of Contents
 
 - [📥 How to Download & Install the APK](#-how-to-download--install-the-apk)
+- [📸 Screenshots & Visual Tour](#-screenshots--visual-tour)
 - [🌟 Why VoiceCall Reminder?](#-why-voicecall-reminder)
 - [✨ Key Features at a Glance](#-key-features-at-a-glance)
 - [🔍 In-Depth Feature Tour](#-in-depth-feature-tour)
@@ -133,6 +147,11 @@ When a reminder triggers:
        └───────────────────────────────┘
 ```
 
+<p align="center">
+  <img src="screenshots/dashboard.jpg" width="280" alt="Nomatic Remind Dashboard Screen" />
+  <br><em>Dashboard with hero next call alert, quick metrics, and AI Bot</em>
+</p>
+
 ---
 
 ### 2. 🗣️ On-Device Text-To-Speech (TTS) Voice Engine
@@ -197,6 +216,11 @@ For complex tasks that involve multiple steps (e.g., *"Morning Routine"*, *"Groc
 - During the incoming call, review the checklist directly on the call screen.
 - Check off subtasks one by one. The progress bar updates in real time!
 
+<p align="center">
+  <img src="screenshots/reminders_list.jpg" width="280" alt="Completed and categorized reminders list" />
+  <br><em>Filtered Reminders List showing categorized items and quick actions</em>
+</p>
+
 ---
 
 ### 8. 🚨 Nag Mode (Persistent Anti-Procrastination)
@@ -215,6 +239,11 @@ Keep your day organized right from your Android Home Screen with the **Nomatic R
 | **Upcoming List Tab** | View your upcoming reminders, page through items (◀ / ▶), and check off tasks with the **Done** button directly from your launcher without opening the app! |
 | **7-Day Calendar Tab** | Interactive weekly calendar row with day indicator dots showing which days have scheduled reminders. Tap any date to inspect reminders for that day, or tap **Today** to return home. |
 | **Quick + Add Button** | Opens a sleek pop-up dialog (`QuickAddReminderActivity`) to schedule a new alert in seconds. |
+
+<p align="center">
+  <img src="screenshots/home_widget.jpg" width="300" alt="Nothing OS Interactive Widget on Android Home Screen" />
+  <br><em>Interactive Home Screen Widget in action on Android launcher</em>
+</p>
 
 ---
 
